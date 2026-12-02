@@ -18227,6 +18227,42 @@
       "type": "or"
     }
   },
+  "41950": {
+    "cross_list_courses": [
+      "INQR-1220",
+      "ITWS-1220"
+    ],
+    "restrictions": {
+      "classification": {
+        "must_be": [
+          "Freshman"
+        ]
+      },
+      "major": {
+        "may_not_be": [
+          "Information Tech & Web Science"
+        ]
+      }
+    }
+  },
+  "41951": {
+    "cross_list_courses": [
+      "INQR-1220",
+      "ITWS-1220"
+    ],
+    "restrictions": {
+      "classification": {
+        "must_be": [
+          "Freshman"
+        ]
+      },
+      "major": {
+        "may_not_be": [
+          "Information Tech & Web Science"
+        ]
+      }
+    }
+  },
   "41952": {
     "cross_list_courses": [
       "COGS-4610",
@@ -29447,6 +29483,15 @@
       "major": {
         "must_be": [
           "Information Tech & Web Science"
+        ]
+      }
+    }
+  },
+  "44145": {
+    "restrictions": {
+      "level": {
+        "must_be": [
+          "Graduate"
         ]
       }
     }
