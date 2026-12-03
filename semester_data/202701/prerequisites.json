@@ -21797,16 +21797,8 @@
       }
     }
   },
-  "42827": {
-    "cross_list_courses": [
-      "MANE-1010"
-    ]
-  },
-  "42828": {
-    "cross_list_courses": [
-      "MANE-1010"
-    ]
-  },
+  "42827": {},
+  "42828": {},
   "42829": {
     "cross_list_courses": [
       "MANE-1010"
@@ -27533,7 +27525,7 @@
     ],
     "restrictions": {
       "level": {
-        "may_not_be": [
+        "must_be": [
           "Graduate"
         ]
       }
@@ -27918,6 +27910,9 @@
     }
   },
   "43940": {
+    "cross_list_courses": [
+      "CSCI-6960"
+    ],
     "restrictions": {
       "level": {
         "must_be": [
@@ -27937,6 +27932,7 @@
   },
   "43942": {
     "cross_list_courses": [
+      "MANE-4260",
       "MGMT-6968"
     ],
     "restrictions": {
@@ -27948,6 +27944,10 @@
     }
   },
   "43943": {
+    "cross_list_courses": [
+      "MANE-6968",
+      "MGMT-6968"
+    ],
     "prerequisites": {
       "nested": [
         {
@@ -28378,13 +28378,6 @@
           "Graduate"
         ]
       }
-    }
-  },
-  "43969": {
-    "prerequisites": {
-      "course": "PSYC 1200",
-      "min_grade": "D",
-      "type": "course"
     }
   },
   "43971": {},
@@ -29074,13 +29067,6 @@
         }
       ],
       "type": "and"
-    },
-    "restrictions": {
-      "major": {
-        "must_be": [
-          "Economics"
-        ]
-      }
     }
   },
   "44092": {
@@ -29174,6 +29160,7 @@
   },
   "44102": {
     "cross_list_courses": [
+      "MANE-4260",
       "MANE-6968"
     ],
     "restrictions": {
@@ -29492,6 +29479,20 @@
       "level": {
         "must_be": [
           "Graduate"
+        ]
+      }
+    }
+  },
+  "44146": {},
+  "44147": {
+    "cross_list_courses": [
+      "MANE-6967"
+    ],
+    "restrictions": {
+      "classification": {
+        "may_not_be": [
+          "Freshman",
+          "Sophomore"
         ]
       }
     }
