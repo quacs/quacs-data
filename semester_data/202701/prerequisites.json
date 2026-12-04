@@ -18232,12 +18232,8 @@
     "restrictions": {
       "classification": {
         "must_be": [
-          "Freshman"
-        ]
-      },
-      "major": {
-        "may_not_be": [
-          "Information Tech & Web Science"
+          "Freshman",
+          "Sophomore"
         ]
       }
     }
@@ -18250,12 +18246,8 @@
     "restrictions": {
       "classification": {
         "must_be": [
-          "Freshman"
-        ]
-      },
-      "major": {
-        "may_not_be": [
-          "Information Tech & Web Science"
+          "Freshman",
+          "Sophomore"
         ]
       }
     }
@@ -29445,7 +29437,8 @@
     "restrictions": {
       "classification": {
         "may_not_be": [
-          "Freshman"
+          "Freshman",
+          "Sophomore"
         ]
       },
       "major": {
@@ -29461,6 +29454,12 @@
       "ITWS-1220"
     ],
     "restrictions": {
+      "classification": {
+        "must_be": [
+          "Freshman",
+          "Sophomore"
+        ]
+      },
       "major": {
         "must_be": [
           "Information Tech & Web Science"
