@@ -17001,6 +17001,10 @@
     }
   },
   "41793": {
+    "cross_list_courses": [
+      "BCBP-6550",
+      "BIOL-6550"
+    ],
     "restrictions": {
       "level": {
         "must_be": [
@@ -17010,6 +17014,10 @@
     }
   },
   "41794": {
+    "cross_list_courses": [
+      "BCBP-6550",
+      "BMED-6700"
+    ],
     "restrictions": {
       "level": {
         "must_be": [
@@ -29438,6 +29446,51 @@
           "Sophomore"
         ]
       }
+    }
+  },
+  "44148": {
+    "cross_list_courses": [
+      "BIOL-6550",
+      "BMED-6700"
+    ],
+    "restrictions": {
+      "level": {
+        "must_be": [
+          "Graduate"
+        ]
+      }
+    }
+  },
+  "44149": {
+    "prerequisites": {
+      "nested": [
+        {
+          "course": "CSCI 1100",
+          "min_grade": "D",
+          "type": "course"
+        },
+        {
+          "course": "PSYC 2120",
+          "min_grade": "D",
+          "type": "course"
+        },
+        {
+          "course": "PHIL 2120",
+          "min_grade": "D",
+          "type": "course"
+        },
+        {
+          "course": "COGS 2120",
+          "min_grade": "D",
+          "type": "course"
+        },
+        {
+          "course": "PSYC 1200",
+          "min_grade": "D",
+          "type": "course"
+        }
+      ],
+      "type": "or"
     }
   }
 }
