@@ -15606,7 +15606,8 @@
   },
   "41672": {
     "cross_list_courses": [
-      "MANE-4965"
+      "MANE-4965",
+      "MANE-6972"
     ],
     "prerequisites": {
       "nested": [
@@ -22080,11 +22081,6 @@
       }
     }
   },
-  "42880": {
-    "cross_list_courses": [
-      "BMED-6961"
-    ]
-  },
   "42881": {
     "cross_list_courses": [
       "MGMT-6720"
@@ -22232,11 +22228,6 @@
   "42892": {
     "cross_list_courses": [
       "MGMT-1260"
-    ]
-  },
-  "42893": {
-    "cross_list_courses": [
-      "MGMT-6775"
     ]
   },
   "42894": {
@@ -29351,7 +29342,8 @@
   "44130": {},
   "44131": {
     "cross_list_courses": [
-      "MANE-4330"
+      "MANE-4330",
+      "MANE-6972"
     ]
   },
   "44132": {},
@@ -29492,5 +29484,48 @@
       ],
       "type": "or"
     }
-  }
+  },
+  "44150": {},
+  "44151": {},
+  "44152": {
+    "cross_list_courses": [
+      "MANE-4330",
+      "MANE-4965"
+    ],
+    "restrictions": {
+      "level": {
+        "must_be": [
+          "Graduate"
+        ]
+      }
+    }
+  },
+  "44153": {
+    "restrictions": {
+      "level": {
+        "must_be": [
+          "Graduate"
+        ]
+      }
+    }
+  },
+  "44154": {
+    "restrictions": {
+      "level": {
+        "must_be": [
+          "Graduate"
+        ]
+      }
+    }
+  },
+  "44155": {
+    "restrictions": {
+      "level": {
+        "must_be": [
+          "Graduate"
+        ]
+      }
+    }
+  },
+  "44156": {}
 }

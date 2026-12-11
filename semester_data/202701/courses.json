@@ -113,12 +113,12 @@
           {
             "act": 0,
             "attribute": "",
-            "cap": 120,
+            "cap": 50,
             "credMax": 0.0,
             "credMin": 0.0,
             "crn": 41446,
             "crse": 1824,
-            "rem": 120,
+            "rem": 50,
             "sec": "01",
             "subj": "ADMN",
             "timeslots": [
@@ -177,14 +177,14 @@
         "id": "ADMN-6400",
         "sections": [
           {
-            "act": 0,
+            "act": 1,
             "attribute": "",
             "cap": 0,
             "credMax": 0.0,
             "credMin": 0.0,
             "crn": 40324,
             "crse": 6400,
-            "rem": 0,
+            "rem": -1,
             "sec": "01",
             "subj": "ADMN",
             "timeslots": [
@@ -9394,12 +9394,12 @@
           {
             "act": 4,
             "attribute": "",
-            "cap": 25,
+            "cap": 15,
             "credMax": 4.0,
             "credMin": 4.0,
             "crn": 43676,
             "crse": 4960,
-            "rem": 21,
+            "rem": 11,
             "sec": "01",
             "subj": "ASTR",
             "timeslots": [
@@ -9417,7 +9417,7 @@
               }
             ],
             "title": "Astrophysics: Interstellar Mdm",
-            "xl_rem": 18
+            "xl_rem": 8
           }
         ],
         "subj": "ASTR",
@@ -9430,12 +9430,12 @@
           {
             "act": 1,
             "attribute": "",
-            "cap": 25,
+            "cap": 15,
             "credMax": 4.0,
             "credMin": 4.0,
             "crn": 43677,
             "crse": 6960,
-            "rem": 24,
+            "rem": 14,
             "sec": "01",
             "subj": "ASTR",
             "timeslots": [
@@ -9453,7 +9453,7 @@
               }
             ],
             "title": "Astrophysics: Interstellar Mdm",
-            "xl_rem": 18
+            "xl_rem": 8
           }
         ],
         "subj": "ASTR",
@@ -16196,41 +16196,6 @@
         "title": "Biomedical Seminar"
       },
       {
-        "crse": 6961,
-        "id": "BMED-6961",
-        "sections": [
-          {
-            "act": 0,
-            "attribute": "",
-            "cap": 15,
-            "credMax": 2.0,
-            "credMin": 2.0,
-            "crn": 42893,
-            "crse": 6961,
-            "rem": 15,
-            "sec": "01",
-            "subj": "BMED",
-            "timeslots": [
-              {
-                "dateEnd": "05/03",
-                "dateStart": "01/11",
-                "days": [
-                  "T"
-                ],
-                "instructor": "Eric Howard Ledet",
-                "location": "Pittsburgh Building 5114",
-                "timeEnd": 1800,
-                "timeStart": 1630
-              }
-            ],
-            "title": "Protect & Commclze Innovation",
-            "xl_rem": 16
-          }
-        ],
-        "subj": "BMED",
-        "title": "Protect & Commclze Innovation"
-      },
-      {
         "crse": 6980,
         "id": "BMED-6980",
         "sections": [
@@ -17593,14 +17558,14 @@
         "id": "BUSN-6305",
         "sections": [
           {
-            "act": 7,
+            "act": 6,
             "attribute": "",
             "cap": 30,
             "credMax": 6.0,
             "credMin": 6.0,
             "crn": 41910,
             "crse": 6305,
-            "rem": 23,
+            "rem": 24,
             "sec": "H01",
             "subj": "BUSN",
             "timeslots": [
@@ -17825,12 +17790,12 @@
           {
             "act": 51,
             "attribute": "",
-            "cap": 60,
+            "cap": 55,
             "credMax": 4.0,
             "credMin": 4.0,
             "crn": 41739,
             "crse": 1100,
-            "rem": 9,
+            "rem": 4,
             "sec": "01",
             "subj": "CHME",
             "timeslots": [
@@ -27678,7 +27643,7 @@
                   "R"
                 ],
                 "instructor": "James A. Hendler",
-                "location": "TBA",
+                "location": "Amos Eaton Hall 217",
                 "timeEnd": 1750,
                 "timeStart": 1600
               }
@@ -34055,7 +34020,7 @@
               }
             ],
             "title": "Mobile Robotics & Planning",
-            "xl_rem": 0
+            "xl_rem": 14
           }
         ],
         "subj": "CSCI",
@@ -34483,6 +34448,30 @@
               }
             ],
             "title": "Learned Mis: Theory & Practice"
+          },
+          {
+            "act": 1,
+            "attribute": "",
+            "cap": 10,
+            "credMax": 9.0,
+            "credMin": 1.0,
+            "crn": 44154,
+            "crse": 6940,
+            "rem": 9,
+            "sec": "02",
+            "subj": "CSCI",
+            "timeslots": [
+              {
+                "dateEnd": "05/03",
+                "dateStart": "01/11",
+                "days": [],
+                "instructor": "Tomasz Strzalkowski",
+                "location": "TBA",
+                "timeEnd": -1,
+                "timeStart": -1
+              }
+            ],
+            "title": "Lit Review Refletive Error Sim"
           }
         ],
         "subj": "CSCI",
@@ -34878,7 +34867,7 @@
               }
             ],
             "title": "Mobile Robotics & Planning",
-            "xl_rem": 0
+            "xl_rem": 14
           }
         ],
         "subj": "CSCI",
@@ -38988,14 +38977,14 @@
             "title": "Mod & Analysis Uncertainty"
           },
           {
-            "act": 42,
+            "act": 43,
             "attribute": "Data Intensive I",
             "cap": 60,
             "credMax": 3.0,
             "credMin": 3.0,
             "crn": 41010,
             "crse": 2600,
-            "rem": 18,
+            "rem": 17,
             "sec": "05",
             "subj": "ENGR",
             "timeslots": [
@@ -44806,7 +44795,7 @@
               }
             ],
             "title": "Mobile Robotics & Planning",
-            "xl_rem": 0
+            "xl_rem": 14
           }
         ],
         "subj": "ECSE",
@@ -46375,7 +46364,7 @@
               }
             ],
             "title": "Mobile Robotics & Planning",
-            "xl_rem": 0
+            "xl_rem": 14
           }
         ],
         "subj": "ECSE",
@@ -46487,9 +46476,9 @@
                   "W"
                 ],
                 "instructor": "Santiago Paternain",
-                "location": "Darrin Communications Center 330",
+                "location": "TBA",
                 "timeEnd": 1150,
-                "timeStart": 1030
+                "timeStart": 1000
               }
             ],
             "title": "Seminar in Ecse"
@@ -46497,6 +46486,38 @@
         ],
         "subj": "ECSE",
         "title": "Seminar in Ecse"
+      },
+      {
+        "crse": 6940,
+        "id": "ECSE-6940",
+        "sections": [
+          {
+            "act": 1,
+            "attribute": "",
+            "cap": 10,
+            "credMax": 9.0,
+            "credMin": 1.0,
+            "crn": 44155,
+            "crse": 6940,
+            "rem": 9,
+            "sec": "01",
+            "subj": "ECSE",
+            "timeslots": [
+              {
+                "dateEnd": "05/03",
+                "dateStart": "01/11",
+                "days": [],
+                "instructor": "Koushik Kar",
+                "location": "TBA",
+                "timeEnd": -1,
+                "timeStart": -1
+              }
+            ],
+            "title": "Casual Infrnce High Perf Comp"
+          }
+        ],
+        "subj": "ECSE",
+        "title": "Casual Infrnce High Perf Comp"
       },
       {
         "crse": 6961,
@@ -50790,6 +50811,30 @@
               }
             ],
             "title": "Immersive Worlds"
+          },
+          {
+            "act": 1,
+            "attribute": "",
+            "cap": 10,
+            "credMax": 9.0,
+            "credMin": 1.0,
+            "crn": 44153,
+            "crse": 6940,
+            "rem": 9,
+            "sec": "03",
+            "subj": "GSAS",
+            "timeslots": [
+              {
+                "dateEnd": "05/03",
+                "dateStart": "01/11",
+                "days": [],
+                "instructor": "Benjamin Chia-Ming Chang",
+                "location": "TBA",
+                "timeEnd": -1,
+                "timeStart": -1
+              }
+            ],
+            "title": "Grad Game Studio Production"
           }
         ],
         "subj": "GSAS",
@@ -54592,6 +54637,30 @@
               }
             ],
             "title": "Ugrad Independent Study"
+          },
+          {
+            "act": 0,
+            "attribute": "",
+            "cap": 50,
+            "credMax": 4.0,
+            "credMin": 1.0,
+            "crn": 44150,
+            "crse": 4940,
+            "rem": 50,
+            "sec": "02",
+            "subj": "ITWS",
+            "timeslots": [
+              {
+                "dateEnd": "05/03",
+                "dateStart": "01/11",
+                "days": [],
+                "instructor": "Kathleen Sturey Fontaine",
+                "location": "TBA",
+                "timeEnd": -1,
+                "timeStart": -1
+              }
+            ],
+            "title": "Ugrad Independent Study"
           }
         ],
         "subj": "ITWS",
@@ -54892,6 +54961,30 @@
                 "dateStart": "01/11",
                 "days": [],
                 "instructor": "Mohammed J. Zaki",
+                "location": "TBA",
+                "timeEnd": -1,
+                "timeStart": -1
+              }
+            ],
+            "title": "Master's Project"
+          },
+          {
+            "act": 0,
+            "attribute": "",
+            "cap": 10,
+            "credMax": 9.0,
+            "credMin": 1.0,
+            "crn": 44156,
+            "crse": 6980,
+            "rem": 10,
+            "sec": "02",
+            "subj": "ITWS",
+            "timeslots": [
+              {
+                "dateEnd": "05/03",
+                "dateStart": "01/11",
+                "days": [],
+                "instructor": "Selmer Bringsjord",
                 "location": "TBA",
                 "timeEnd": -1,
                 "timeStart": -1
@@ -57805,6 +57898,30 @@
           {
             "act": 0,
             "attribute": "",
+            "cap": 50,
+            "credMax": 4.0,
+            "credMin": 1.0,
+            "crn": 44151,
+            "crse": 4940,
+            "rem": 50,
+            "sec": "04",
+            "subj": "MGMT",
+            "timeslots": [
+              {
+                "dateEnd": "05/03",
+                "dateStart": "01/11",
+                "days": [],
+                "instructor": "Kedong Chen",
+                "location": "TBA",
+                "timeEnd": -1,
+                "timeStart": -1
+              }
+            ],
+            "title": "Ugrad Independent Study"
+          },
+          {
+            "act": 0,
+            "attribute": "",
             "cap": 4,
             "credMax": 4.0,
             "credMin": 1.0,
@@ -58721,41 +58838,6 @@
         ],
         "subj": "MGMT",
         "title": "Internet Marketing"
-      },
-      {
-        "crse": 6775,
-        "id": "MGMT-6775",
-        "sections": [
-          {
-            "act": 4,
-            "attribute": "",
-            "cap": 10,
-            "credMax": 2.0,
-            "credMin": 2.0,
-            "crn": 42880,
-            "crse": 6775,
-            "rem": 6,
-            "sec": "01",
-            "subj": "MGMT",
-            "timeslots": [
-              {
-                "dateEnd": "05/03",
-                "dateStart": "01/11",
-                "days": [
-                  "T"
-                ],
-                "instructor": "Eric Howard Ledet",
-                "location": "Pittsburgh Building 5114",
-                "timeEnd": 1800,
-                "timeStart": 1630
-              }
-            ],
-            "title": "Protect & Commclze Innovation",
-            "xl_rem": 16
-          }
-        ],
-        "subj": "MGMT",
-        "title": "Protect & Commclze Innovation"
       },
       {
         "crse": 6840,
@@ -64382,7 +64464,7 @@
               }
             ],
             "title": "Intro Diff Equations",
-            "xl_rem": 25
+            "xl_rem": 24
           },
           {
             "act": 30,
@@ -64421,17 +64503,17 @@
               }
             ],
             "title": "Intro Diff Equations",
-            "xl_rem": 25
+            "xl_rem": 24
           },
           {
-            "act": 20,
+            "act": 21,
             "attribute": "Introductory Level Course",
             "cap": 30,
             "credMax": 4.0,
             "credMin": 4.0,
             "crn": 40101,
             "crse": 2400,
-            "rem": 10,
+            "rem": 9,
             "sec": "11",
             "subj": "MATH",
             "timeslots": [
@@ -64460,7 +64542,7 @@
               }
             ],
             "title": "Intro Diff Equations",
-            "xl_rem": 25
+            "xl_rem": 24
           },
           {
             "act": 23,
@@ -64499,7 +64581,7 @@
               }
             ],
             "title": "Intro Diff Equations",
-            "xl_rem": 25
+            "xl_rem": 24
           },
           {
             "act": 31,
@@ -66199,14 +66281,14 @@
             "title": "Essence Of Enginring Mechanics"
           },
           {
-            "act": 55,
+            "act": 56,
             "attribute": "",
             "cap": 80,
             "credMax": 4.0,
             "credMin": 4.0,
             "crn": 42828,
             "crse": 1010,
-            "rem": 25,
+            "rem": 24,
             "sec": "02",
             "subj": "MANE",
             "timeslots": [
@@ -66426,12 +66508,12 @@
           {
             "act": 43,
             "attribute": "",
-            "cap": 85,
+            "cap": 75,
             "credMax": 4.0,
             "credMin": 4.0,
             "crn": 43890,
             "crse": 2010,
-            "rem": 42,
+            "rem": 32,
             "sec": "01",
             "subj": "MANE",
             "timeslots": [
@@ -66475,12 +66557,12 @@
           {
             "act": 65,
             "attribute": "",
-            "cap": 85,
+            "cap": 75,
             "credMax": 4.0,
             "credMin": 4.0,
             "crn": 43891,
             "crse": 2010,
-            "rem": 20,
+            "rem": 10,
             "sec": "02",
             "subj": "MANE",
             "timeslots": [
@@ -66524,12 +66606,12 @@
           {
             "act": 65,
             "attribute": "",
-            "cap": 85,
+            "cap": 75,
             "credMax": 4.0,
             "credMin": 4.0,
             "crn": 43892,
             "crse": 2010,
-            "rem": 20,
+            "rem": 10,
             "sec": "03",
             "subj": "MANE",
             "timeslots": [
@@ -71573,12 +71655,12 @@
           {
             "act": 52,
             "attribute": "",
-            "cap": 60,
+            "cap": 50,
             "credMax": 3.0,
             "credMin": 3.0,
             "crn": 43693,
             "crse": 4730,
-            "rem": 8,
+            "rem": -2,
             "sec": "01",
             "subj": "MANE",
             "timeslots": [
@@ -72086,12 +72168,12 @@
           {
             "act": 31,
             "attribute": "Data Intensive II",
-            "cap": 45,
+            "cap": 40,
             "credMax": 2.0,
             "credMin": 2.0,
             "crn": 40246,
             "crse": 4920,
-            "rem": 14,
+            "rem": 9,
             "sec": "01",
             "subj": "MANE",
             "timeslots": [
@@ -72112,12 +72194,12 @@
           {
             "act": 34,
             "attribute": "Data Intensive II",
-            "cap": 45,
+            "cap": 40,
             "credMax": 2.0,
             "credMin": 2.0,
             "crn": 40381,
             "crse": 4920,
-            "rem": 11,
+            "rem": 6,
             "sec": "02",
             "subj": "MANE",
             "timeslots": [
@@ -75267,7 +75349,7 @@
               }
             ],
             "title": "Mobile Robotics & Planning",
-            "xl_rem": 0
+            "xl_rem": 14
           }
         ],
         "subj": "MANE",
@@ -76030,7 +76112,7 @@
               }
             ],
             "title": "Mobile Robotics & Planning",
-            "xl_rem": 0
+            "xl_rem": 14
           }
         ],
         "subj": "MANE",
@@ -76352,6 +76434,42 @@
         ],
         "subj": "MANE",
         "title": "Fundamentals Finite Elmnt Meth"
+      },
+      {
+        "crse": 6972,
+        "id": "MANE-6972",
+        "sections": [
+          {
+            "act": 0,
+            "attribute": "",
+            "cap": 28,
+            "credMax": 3.0,
+            "credMin": 3.0,
+            "crn": 44152,
+            "crse": 6972,
+            "rem": 28,
+            "sec": "01",
+            "subj": "MANE",
+            "timeslots": [
+              {
+                "dateEnd": "05/03",
+                "dateStart": "01/11",
+                "days": [
+                  "T",
+                  "F"
+                ],
+                "instructor": "Asish Ghosh",
+                "location": "Russell Sage Laboratory 1211",
+                "timeEnd": 1550,
+                "timeStart": 1400
+              }
+            ],
+            "title": "Lss3 Lean Manuf Operation Dsgn",
+            "xl_rem": 18
+          }
+        ],
+        "subj": "MANE",
+        "title": "Lss3 Lean Manuf Operation Dsgn"
       },
       {
         "crse": 6980,
@@ -85298,12 +85416,12 @@
           {
             "act": 2,
             "attribute": "",
-            "cap": 25,
+            "cap": 15,
             "credMax": 4.0,
             "credMin": 4.0,
             "crn": 43678,
             "crse": 4961,
-            "rem": 23,
+            "rem": 13,
             "sec": "01",
             "subj": "PHYS",
             "timeslots": [
@@ -85321,7 +85439,7 @@
               }
             ],
             "title": "Astrophysics: Interstellar Mdm",
-            "xl_rem": 18
+            "xl_rem": 8
           }
         ],
         "subj": "PHYS",
@@ -85470,12 +85588,12 @@
           {
             "act": 0,
             "attribute": "",
-            "cap": 25,
+            "cap": 15,
             "credMax": 4.0,
             "credMin": 4.0,
             "crn": 43679,
             "crse": 6961,
-            "rem": 25,
+            "rem": 15,
             "sec": "01",
             "subj": "PHYS",
             "timeslots": [
@@ -85493,7 +85611,7 @@
               }
             ],
             "title": "Astrophysics: Interstellar Mdm",
-            "xl_rem": 18
+            "xl_rem": 8
           }
         ],
         "subj": "PHYS",
@@ -87296,7 +87414,7 @@
               }
             ],
             "title": "Math Methods In Psyc Sci",
-            "xl_rem": 3
+            "xl_rem": 18
           },
           {
             "act": 4,
@@ -87324,7 +87442,7 @@
               }
             ],
             "title": "Math Methods In Psyc Sci",
-            "xl_rem": 3
+            "xl_rem": 18
           }
         ],
         "subj": "PSYC",
@@ -87977,7 +88095,7 @@
               }
             ],
             "title": "Mobile Robotics & Planning",
-            "xl_rem": 0
+            "xl_rem": 14
           }
         ],
         "subj": "ROBT",
@@ -88357,14 +88475,14 @@
             "title": "Pd - Tech Issues & Solutions"
           },
           {
-            "act": 26,
+            "act": 27,
             "attribute": "PDII Option for Engr Majors",
             "cap": 35,
             "credMax": 2.0,
             "credMin": 2.0,
             "crn": 41648,
             "crse": 4100,
-            "rem": 9,
+            "rem": 8,
             "sec": "05",
             "subj": "STSO",
             "timeslots": [
