@@ -10987,20 +10987,6 @@
       "type": "and"
     }
   },
-  "41201": {
-    "restrictions": {
-      "campus": {
-        "must_be": [
-          "Hartford"
-        ]
-      },
-      "level": {
-        "must_be": [
-          "Graduate"
-        ]
-      }
-    }
-  },
   "41202": {
     "restrictions": {
       "classification": {
@@ -29527,5 +29513,31 @@
       }
     }
   },
-  "44156": {}
+  "44156": {},
+  "44157": {
+    "cross_list_courses": [
+      "MATP-6620"
+    ],
+    "restrictions": {
+      "level": {
+        "must_be": [
+          "Graduate"
+        ]
+      }
+    }
+  },
+  "44158": {
+    "cross_list_courses": [
+      "ISYE-6760"
+    ],
+    "restrictions": {
+      "classification": {
+        "may_not_be": [
+          "Freshman",
+          "Junior",
+          "Sophomore"
+        ]
+      }
+    }
+  }
 }
